@@ -1,16 +1,16 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Fast, isolated development worktrees for agents and developers",
   "homepage": "https://github.com/niks0501/arboveil",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/niks0501/arboveil/releases/download/v0.2.0/arboveil_0.2.0_windows_amd64.zip",
-      "hash": "011394c2cc95b60077b577f23b402418813c940b3782f30537f2c69985f57eb7"
+      "url": "https://github.com/niks0501/arboveil/releases/download/v0.2.1/arboveil_0.2.1_windows_amd64.zip",
+      "hash": "0ec8efd2180b0cc479871dec93af2be576e96bea8684074629860aad937967d6"
     },
     "arm64": {
-      "url": "https://github.com/niks0501/arboveil/releases/download/v0.2.0/arboveil_0.2.0_windows_arm64.zip",
-      "hash": "7b358383f89f7d3357e1038ff8d9f945cfdb5d02ce3338330ec95ba59656a24c"
+      "url": "https://github.com/niks0501/arboveil/releases/download/v0.2.1/arboveil_0.2.1_windows_arm64.zip",
+      "hash": "44dd92121a3f9c717572ef44972bc6ec9a89b3bfe4b971fa1e68feccac81b432"
     }
   },
   "bin": "arboveil.exe",
